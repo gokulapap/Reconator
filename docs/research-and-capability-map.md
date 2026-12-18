@@ -152,7 +152,7 @@ automated:
 
 ## Primary public references
 
-- [OWASP WSTG information gathering and application architecture](https://wstg.owasp.org/latest/4-Web_Application_Security_Testing/01-Information_Gathering/10-Map_Application_Architecture/)
+- [OWASP WSTG information gathering and application architecture](https://wstg.owasp.org/latest/05-Information_Gathering/09-Map_Application_Architecture/)
 - [OWASP WSTG application entry-point identification](https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/01-Information_Gathering/06-Identify_Application_Entry_Points/)
 - [OWASP WSTG API reconnaissance](https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/12-API_Testing/01-API_Reconnaissance)
 - [MITRE ATT&CK Reconnaissance: active scanning](https://attack.mitre.org/techniques/T1595/)
